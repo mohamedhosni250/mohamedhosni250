@@ -4,6 +4,8 @@
 
 Independent web developer based in Egypt. I build Shopify and WooCommerce stores, WordPress websites and Laravel applications for businesses in Egypt and the Gulf. My work includes Arabic and RTL storefronts, tourism websites, payment integrations and conversion tracking.
 
+<p dir="rtl">محمد حسني، مطور مواقع ومتاجر في مصر. أعمل على Shopify وWordPress وWooCommerce وLaravel، وأطور متاجر عربية ومواقع سياحة وحجز مباشر للفنادق، مع ربط بوابات الدفع وتتبع التحويلات لمصر والخليج.</p>
+
 - [Website](https://mohamed-hosni.com) · [الموقع بالعربية](https://mohamed-hosni.com/ar) · [24 project case studies](https://mohamed-hosni.com/projects)
 - Tourism and hospitality · [Elphardous Hotels in Luxor](https://mohamed-hosni.com/projects/elphardous-hotels-luxor), [Egyptian Trips](https://mohamed-hosni.com/projects/egyptian-trips-egypt-tours), [Sokar Travel](https://mohamed-hosni.com/projects/sokar-travel)
 - Ecommerce · [E-UBM Shopify storefront](https://mohamed-hosni.com/projects/e-ubm-shopify-storefront)
